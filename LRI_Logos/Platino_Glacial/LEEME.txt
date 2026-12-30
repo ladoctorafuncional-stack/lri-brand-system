@@ -1,0 +1,14 @@
+LONGEVITY RESEARCH INSTITUTE — LOGO EN TINTAS PLATINO GLACIAL (paleta definitiva)
+==============================================================================
+
+Mismo vector maestro de LRI_Logos/SVG: el dibujo no cambia, solo la tinta.
+
+  abisal   #13202D          principal, sobre blanco, papel o hielo
+  platino  degradado platino metálico, sobre abisal o noche
+  acero    #3E5F7A          sobre plata o hielo
+  hielo    #D8E4EC          sobre acero, degradados o foto con velo
+  blanco   #FFFFFF          sobre fotografía con velo
+  negro    #000000          una sola tinta
+
+SVG/  vector maestro · PNG/  fondo transparente, 3100 px de ancho · PDF/  vector para imprenta (200 mm)
+La versión platino en impresos se resuelve con foil o tinta metálica; el PDF usa el degradado de pantalla.

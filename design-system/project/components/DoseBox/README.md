@@ -1,0 +1,1 @@
+Bloque central de la etiqueta: nombre en `product-name` (Poppins 600, `petroleo`), descriptor en `product-descriptor` (itálica Mencken Std Head 400) y presentación en `dose` dentro de un recuadro de borde `petroleo` de 1 px, esquina recta. Unidades técnicas con espacio (`250 MG × 60 CÁPSULAS`).

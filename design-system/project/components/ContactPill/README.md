@@ -1,0 +1,1 @@
+Cierre obligatorio de toda pieza, igual que en LCI: WhatsApp + usuario + web en una sola línea, filete fino `perla` translúcido. Píldora radio 60 px en afiches, rectángulo radio 16 px en stories. **Los datos de contacto de LRI están por definir**: la muestra usa marcadores de posición.

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+tools/tmp*/
+tools/check*.html
+tools/check*.png
+tools/check_same_canvas.svg
+tools/overlay_4x.png
+tools/side_by_side.png
+.DS_Store
+Thumbs.db
+deploy/CODIGO_DE_ACCESO.txt
+deploy/salida/
+deploy/LRI_hostinger.zip
+web/dist/

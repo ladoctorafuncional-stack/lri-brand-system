@@ -1,0 +1,162 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-10-04T19:57:12Z"
+ },
+ "title": "LRI",
+ "namespace": "LRI",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "m",
+   "order": [
+    "LRI_logo_petroleo.svg",
+    "LRI_logo_navy-profundo.svg",
+    "LRI_logo_perla.svg",
+    "LRI_logo_plata.svg",
+    "LRI_logo_blanco.svg",
+    "LRI_logo_negro.svg",
+    "LRI_logo_petroleo.pdf",
+    "LRI_logo_navy-profundo.pdf",
+    "LRI_logo_perla.pdf",
+    "LRI_logo_plata.pdf",
+    "LRI_logo_blanco.pdf",
+    "LRI_logo_negro.pdf",
+    "LRI_logo_petroleo.png",
+    "LRI_logo_navy-profundo.png",
+    "LRI_logo_perla.png",
+    "LRI_logo_plata.png",
+    "LRI_logo_blanco.png",
+    "LRI_logo_negro.png"
+   ],
+   "files": {
+    "LRI_logo_petroleo.svg": {
+     "name": "LRI_logo_petroleo.svg",
+     "blob": "c8efc9ea05ab997444fef54829deb08a",
+     "size": 7044,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_navy-profundo.svg": {
+     "name": "LRI_logo_navy-profundo.svg",
+     "blob": "564858f74bf249756ba0d8d041f81eba",
+     "size": 7049,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_perla.svg": {
+     "name": "LRI_logo_perla.svg",
+     "blob": "df96b3b2b980117a40d83ad13857c316",
+     "size": 7041,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_plata.svg": {
+     "name": "LRI_logo_plata.svg",
+     "blob": "4c589a797b17892cdacc81533bc49bfb",
+     "size": 7041,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_blanco.svg": {
+     "name": "LRI_logo_blanco.svg",
+     "blob": "5293c3823de3361b3af32c293352b0c5",
+     "size": 7042,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_negro.svg": {
+     "name": "LRI_logo_negro.svg",
+     "blob": "ae104d587bd399f117d93b08654c9524",
+     "size": 7041,
+     "type": "image/svg+xml"
+    },
+    "LRI_logo_petroleo.pdf": {
+     "name": "LRI_logo_petroleo.pdf",
+     "blob": "83bc8336f3b9b4e8b73d043873fdcec6",
+     "size": 5960,
+     "type": "application/pdf"
+    },
+    "LRI_logo_navy-profundo.pdf": {
+     "name": "LRI_logo_navy-profundo.pdf",
+     "blob": "7fe1ec03c44bddba76ee0260bbdc3655",
+     "size": 5966,
+     "type": "application/pdf"
+    },
+    "LRI_logo_perla.pdf": {
+     "name": "LRI_logo_perla.pdf",
+     "blob": "9d447fec2cfb70adfded9ebcddfbb996",
+     "size": 5959,
+     "type": "application/pdf"
+    },
+    "LRI_logo_plata.pdf": {
+     "name": "LRI_logo_plata.pdf",
+     "blob": "c7e1aee6d5d990138d44d73c377c907a",
+     "size": 5957,
+     "type": "application/pdf"
+    },
+    "LRI_logo_blanco.pdf": {
+     "name": "LRI_logo_blanco.pdf",
+     "blob": "27ceca7bf3bb5465f4f9e815b02b95ab",
+     "size": 5951,
+     "type": "application/pdf"
+    },
+    "LRI_logo_negro.pdf": {
+     "name": "LRI_logo_negro.pdf",
+     "blob": "610c50c8ca546950139c0b4d0717258c",
+     "size": 5949,
+     "type": "application/pdf"
+    },
+    "LRI_logo_petroleo.png": {
+     "name": "LRI_logo_petroleo.png",
+     "blob": "04ce34ee31579bd9f41ae92d9cea970d",
+     "size": 131473,
+     "type": "image/png"
+    },
+    "LRI_logo_navy-profundo.png": {
+     "name": "LRI_logo_navy-profundo.png",
+     "blob": "71d0ff4a54d20d786870e122ad0f9f9d",
+     "size": 140091,
+     "type": "image/png"
+    },
+    "LRI_logo_perla.png": {
+     "name": "LRI_logo_perla.png",
+     "blob": "6c8382c0a23cc2223a6c2808ffd83ea3",
+     "size": 139484,
+     "type": "image/png"
+    },
+    "LRI_logo_plata.png": {
+     "name": "LRI_logo_plata.png",
+     "blob": "ccd98d1719c2bc176fae1bc87ca8596c",
+     "size": 140849,
+     "type": "image/png"
+    },
+    "LRI_logo_blanco.png": {
+     "name": "LRI_logo_blanco.png",
+     "blob": "9f9899ade4b1006d9cf81b8bd465a831",
+     "size": 105090,
+     "type": "image/png"
+    },
+    "LRI_logo_negro.png": {
+     "name": "LRI_logo_negro.png",
+     "blob": "7c1cf831927e03737f56def83b0eb5cf",
+     "size": 93011,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Dra. Carolina",
+  "at": "2026-10-04T19:57:12Z",
+  "via": "Claude Code",
+  "note": "Sistema definitivo LRI: reglas de LCI (Mencken + Poppins, master itálico, ritmo, motivos, feed) con paleta Perla Petróleo + agua marina y recursos de Platino Glacial."
+ }
+}

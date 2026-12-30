@@ -1,0 +1,1 @@
+Franja `petroleo` de lado a lado con el logo `perla` centrado (en cajas premium, `plata` en foil): el ancla de toda la línea. Alto = logo + ½ X arriba y abajo como mínimo; misma altura en todos los productos para formar franja continua en el estante. Nada más dentro de la banda.

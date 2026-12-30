@@ -1,0 +1,1 @@
+El motivo conector de LCI, que en LRI se lee como red de biomarcadores: línea fina `teal-gris` con nodos circulares para 2–4 ítems en cascada. Un solo nodo puede ir en `agua-marina` para marcar el dato activo. Más de 4 ítems pierde el efecto.

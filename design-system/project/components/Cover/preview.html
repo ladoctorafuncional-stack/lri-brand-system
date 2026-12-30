@@ -1,0 +1,26 @@
+<!-- @dsCard height=300 -->
+<style>
+  html,body{margin:0;padding:0;}
+  .cover{width:960px;height:300px;position:relative;overflow:hidden;background:var(--glaciar,#F7F8FC);font-family:'Poppins',system-ui,sans-serif;}
+  .k1{fill:var(--navy-profundo,#1A2730);} .k2{fill:var(--petroleo,#014655);} .k3{fill:var(--perla,#DCE0E3);} .k4{fill:var(--agua-marina,#4CC3C9);}
+  .rl{stroke:var(--teal-gris,#6A9099);} .nd{fill:var(--teal-gris,#6A9099);} .tile{rx:var(--radius-sm,6px);}
+  .name{position:absolute;left:48px;bottom:62px;font-weight:600;font-size:120px;line-height:.92;color:var(--petroleo,#014655);}
+  .tag{position:absolute;left:50px;bottom:26px;max-width:420px;font-size:14px;line-height:1.35;color:var(--teal-texto,#4E6E76);}
+</style>
+<div class="cover">
+  <svg width="960" height="300" viewBox="0 0 960 300" xmlns="http://www.w3.org/2000/svg">
+    <!-- blocks: navy-profundo slab (256×300), petroleo (176×184), perla (176×100), agua-marina disc (r 24) as the single luminous accent; rx radius-sm -->
+    <!-- arrangement: tall dark slab at x=480, petroleo block stacked over perla to its right, bleeding off top, right and bottom edges -->
+    <!-- pattern: the biomarker connector (LCI motif, read as biomarkers in LRI) — a teal-gris hairline with three nodes crossing the blocks, one node lit in agua-marina -->
+    <!-- scales: gap space-3 (16px), node r 8 (space-2), hairline 1.4px, rx radius-sm (6px) -->
+    <rect class="k1 tile" x="480" y="0" width="256" height="300"/>
+    <rect class="k2 tile" x="752" y="0" width="208" height="184"/>
+    <rect class="k3 tile" x="752" y="200" width="208" height="100"/>
+    <line class="rl" x1="500" y1="150" x2="940" y2="150" stroke-width="1.4"/>
+    <circle class="nd" cx="560" cy="150" r="8"/>
+    <circle class="nd" cx="700" cy="150" r="8"/>
+    <circle class="k4" cx="856" cy="150" r="12"/>
+  </svg>
+  <div class="name">LRI</div>
+  <div class="tag">Longevity Research Institute: el sistema de LCI con la paleta Perla Petróleo y los recursos científicos de Platino Glacial.</div>
+</div>

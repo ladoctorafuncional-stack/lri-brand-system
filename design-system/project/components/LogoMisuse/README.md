@@ -1,0 +1,1 @@
+Seis errores que nunca se cometen con el logotipo LRI (cada muestra está tachada): deformarlo, rotarlo, recolorearlo fuera de las seis tintas, darle efectos, poner `plata` o `perla` sobre claro, o colocarlo sobre fondo cargado sin velo `navy-profundo`. Tampoco se recomponen sus líneas, se cambian sus tipografías ni se le añaden ® / ™ sin validación legal.

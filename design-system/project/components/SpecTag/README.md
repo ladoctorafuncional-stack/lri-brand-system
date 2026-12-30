@@ -1,0 +1,1 @@
+Par etiqueta/valor para datos técnicos: etiqueta en `spec-label` dentro de un recuadro de borde `teal-gris` de 1 px, valor en `spec-value` `petroleo`. Sobre etiqueta blanca no se usa `plata` (no se ve); en cajas oscuras, el dato de calidad puede llevar borde `plata`. Sin íconos en lugar de etiquetas.

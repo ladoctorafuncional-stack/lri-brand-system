@@ -1,0 +1,1 @@
+Marco para una frase corta. Caja simple: borde `teal-gris` (sobre claro) o `perla` (sobre oscuro) de 1,6 px, radio 3 px. Caja de oferta: borde `plata` 1,5 px, radio 16 px, sobre fondo oscuro (cuenta como uno de los 1–2 acentos). Dentro de una caja, la itálica usa el rol `acento`.

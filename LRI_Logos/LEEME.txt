@@ -1,0 +1,24 @@
+LONGEVITY RESEARCH INSTITUTE — LOGO VECTORIZADO (fiel al original)
+====================================================================
+
+Vectorización exacta del logo original: mismas letras, pesos, tamaños, espaciado y filetes.
+Nada fue rediseñado. Verificado por superposición píxel a píxel con el archivo original.
+
+TIPOGRAFÍA DEL LOGO (medida sobre el original)
+  LONGEVITY  Poppins SemiBold
+  RESEARCH   Poppins ExtraLight (≈13 % más alto que LONGEVITY)
+  INSTITUTE  Poppins Regular, tracking amplio, entre dos filetes
+  Todo el texto está convertido a trazos: no necesita tener Poppins instalada.
+
+CARPETAS
+  SVG/  Vector maestro. Illustrator, Figma, Canva, Inkscape, web.
+  PDF/  Vector 100 % (sin imágenes ni fuentes). Para enviar a imprenta.
+  PNG/  Fondo transparente, ~3100 px de ancho. Word, PowerPoint, redes, WhatsApp.
+
+COLORES (paleta definitiva Perla Petróleo; solo cambia la tinta, el dibujo es idéntico)
+  petroleo        #014655   versión principal, sobre blanco / glaciar / perla
+  navy-profundo   #1A2730   sobre fondos claros, máximo contraste
+  perla           #DCE0E3   sobre navy profundo o petróleo
+  plata           #D3DADF   foil plateado sobre fondo oscuro
+  blanco          #FFFFFF   sobre fotografía con velo o teal
+  negro           #000000   una tinta

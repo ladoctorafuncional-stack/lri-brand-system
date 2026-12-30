@@ -1,0 +1,1 @@
+Banda translúcida detrás de 2–6 palabras dentro de un párrafo. Tonos: `perla` (por defecto sobre oscuro), `teal-gris` (estructural) y `agua-marina` (solo una vez por pieza, cuenta como acento). Padding `.06em .34em` proporcional; `box-decoration-break: clone` para saltos de línea limpios.
