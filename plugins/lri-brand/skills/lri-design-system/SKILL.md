@@ -3,6 +3,8 @@ name: lri-design-system
 description: "Sistema de diseño de marca del Longevity Research Institute (LRI), instituto de investigación clínica de la Dra. Carolina Rodríguez Morales. Define la paleta oficial Platino Glacial, el logotipo único (vectorización fiel, no se redibuja), la tipografía (Poppins, Instrument Serif itálica, IBM Plex Mono) y las reglas de etiqueta de producto y piezas de redes. Úsalo SIEMPRE que se construya cualquier pieza visual, documento o etiqueta de LRI, para que el resultado sea idéntico al estándar de marca aprobado."
 ---
 
+> **Sin cápsula de contacto (29-dic-2026, Dra.):** ninguna pieza de LRI (feed, historias, portadas) lleva la cápsula de web/WhatsApp/usuario; reemplaza lo que diga el README del design-system. Solo si ella la pide.
+
 # LRI — Sistema de Diseño (motor de marca)
 
 Fuente única de verdad del estilo visual de **Longevity Research Institute**. No se inventa
