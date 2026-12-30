@@ -1,0 +1,15 @@
+{
+  "name": "lri-brand-system",
+  "owner": { "name": "Dra. Carolina Rodríguez — Longevity Research Institute" },
+  "metadata": {
+    "description": "Marketplace de marca de LRI. Este repositorio es la fuente única; Cowork, Claude Code y Claude Design se actualizan desde aquí.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "lri-brand",
+      "source": "./plugins/lri-brand",
+      "description": "Motor de marca del Longevity Research Institute: paleta Platino Glacial, logotipo, tipografía y piezas de etiqueta/redes."
+    }
+  ]
+}
