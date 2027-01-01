@@ -15,7 +15,9 @@ CARPETAS
   PDF/  Vector 100 % (sin imágenes ni fuentes). Para enviar a imprenta.
   PNG/  Fondo transparente, ~3100 px de ancho. Word, PowerPoint, redes, WhatsApp.
 
-COLORES (paleta definitiva Perla Petróleo; solo cambia la tinta, el dibujo es idéntico)
+*** TINTAS RETIRADAS: no usar en piezas nuevas. Las vigentes están en Platino_Glacial/ ***
+
+COLORES (paleta retirada Perla Petróleo; solo cambia la tinta, el dibujo es idéntico)
   petroleo        #014655   versión principal, sobre blanco / glaciar / perla
   navy-profundo   #1A2730   sobre fondos claros, máximo contraste
   perla           #DCE0E3   sobre navy profundo o petróleo

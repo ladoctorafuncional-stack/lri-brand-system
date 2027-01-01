@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Genera el Design System definitivo de LRI en ../design-system/project.
+"""HISTÓRICO (paleta retirada). Genera el Design System anterior de LRI en ../design-system/project.
 
 Sistema LCI (Mencken Std + Poppins, reglas medidas de Paola: interlineado, tracking, diagramación,
 jerarquía, fondos, contraste, motivos) con la paleta Perla Petróleo + recursos de Platino Glacial.
@@ -121,7 +121,9 @@ tokens = {
 w("tokens.json", json.dumps(tokens, ensure_ascii=False, indent=1))
 
 # ═══════════════════════════ README.md ═══════════════════════════
-README = f"""Longevity Research Institute (LRI) es la línea de investigación y suplementos de la Dra. Carolina Rodríguez Morales, marca hermana de Longevity Clinical Institute. **Usa el sistema de diseño de LCI sin cambios** (tipografías, interlineado, tracking, diagramación, jerarquía, fondos, manejo de contraste, motivos y comunicación de marca, medidos sobre las piezas maestras de Diana Paola Londoño) **con su propia paleta: Perla Petróleo**, enriquecida con los recursos científicos de Platino Glacial (moléculas de vidrio, biomarcadores, iconografía lineal). El estándar es el mismo de LCI: "como si Paola lo hiciera"; si una pieza difiere de la regla medida, gana la regla.
+README = f"""> **HISTÓRICO, NO USAR.** Este sistema usa la paleta retirada Perla Petróleo. La marca vigente de LRI es **Platino Glacial**: ver `manual/LRI_Manual_de_Marca_v2.pdf` y `LRI_Logos/Platino_Glacial/`.
+
+Longevity Research Institute (LRI) es la línea de investigación y suplementos de la Dra. Carolina Rodríguez Morales, marca hermana de Longevity Clinical Institute. **Usa el sistema de diseño de LCI sin cambios** (tipografías, interlineado, tracking, diagramación, jerarquía, fondos, manejo de contraste, motivos y comunicación de marca, medidos sobre las piezas maestras de Diana Paola Londoño) **con su propia paleta: Perla Petróleo**, enriquecida con los recursos científicos de Platino Glacial (moléculas de vidrio, biomarcadores, iconografía lineal). El estándar es el mismo de LCI: "como si Paola lo hiciera"; si una pieza difiere de la regla medida, gana la regla.
 
 ## Personalidad de marca
 
@@ -406,7 +408,7 @@ index = {"v": 3, "layout": "files", "createdOnFiles": {"v": 1, "at": now}, "titl
          "sections": {}, "groups": ["Logos"], "assetGroups": {"Logos": {"name": "Logos", "tile": "m", "order": order, "files": files}},
          "blobs": {}, "docs": {"readme": "project/README.md", "sections": []},
          "lastChange": {"by": "Dra. Carolina", "at": now, "via": "Claude Code",
-                        "note": "Sistema definitivo LRI: reglas de LCI (Mencken + Poppins, master itálico, ritmo, motivos, feed) con paleta Perla Petróleo + agua marina y recursos de Platino Glacial."}}
+                        "note": "HISTÓRICO, NO USAR (vigente: Platino Glacial). Sistema anterior LRI: reglas de LCI (Mencken + Poppins, master itálico, ritmo, motivos, feed) con paleta Perla Petróleo + agua marina y recursos de Platino Glacial."}}
 w("design-system.json", json.dumps(index, ensure_ascii=False, indent=1))
 
 for r, _, fs in os.walk(P):

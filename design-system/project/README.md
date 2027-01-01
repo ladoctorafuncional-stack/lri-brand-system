@@ -1,3 +1,5 @@
+> **HISTÓRICO, NO USAR.** Este sistema usa la paleta retirada Perla Petróleo. La marca vigente de LRI es **Platino Glacial**: ver `manual/LRI_Manual_de_Marca_v2.pdf` y `LRI_Logos/Platino_Glacial/`.
+
 Longevity Research Institute (LRI) es la línea de investigación y suplementos de la Dra. Carolina Rodríguez Morales, marca hermana de Longevity Clinical Institute. **Usa el sistema de diseño de LCI sin cambios** (tipografías, interlineado, tracking, diagramación, jerarquía, fondos, manejo de contraste, motivos y comunicación de marca, medidos sobre las piezas maestras de Diana Paola Londoño) **con su propia paleta: Perla Petróleo**, enriquecida con los recursos científicos de Platino Glacial (moléculas de vidrio, biomarcadores, iconografía lineal). El estándar es el mismo de LCI: "como si Paola lo hiciera"; si una pieza difiere de la regla medida, gana la regla.
 
 ## Personalidad de marca
